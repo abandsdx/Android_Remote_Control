@@ -1,0 +1,39 @@
+# General
+.DS_Store
+Thumbs.db
+*.swp
+*~
+desktop.ini
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.sublime-*
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Android (root level ignores if any)
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Sensitive
+.env
+.env.*
+! .env.example
